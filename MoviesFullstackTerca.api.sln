@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoviesFullstackTerca.api", "MoviesFullstackTerca.api\MoviesFullstackTerca.api.csproj", "{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BFFDE147-9D62-41F1-9D7E-228808DD4739}
+	EndGlobalSection
+EndGlobal

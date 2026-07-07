@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|c:\\users\\cursos p\u00F3s rio\\documents\\development\\fullstackterca\\aulas-backend\\development\\moviesfullstackterca.api\\moviesfullstackterca.api\\services\\recaptchaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|solutionrelative:moviesfullstackterca.api\\services\\recaptchaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|c:\\users\\cursos p\u00F3s rio\\documents\\development\\fullstackterca\\aulas-backend\\development\\moviesfullstackterca.api\\moviesfullstackterca.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|solutionrelative:moviesfullstackterca.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|c:\\users\\cursos p\u00F3s rio\\documents\\development\\fullstackterca\\aulas-backend\\development\\moviesfullstackterca.api\\moviesfullstackterca.api\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|solutionrelative:moviesfullstackterca.api\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|c:\\users\\cursos p\u00F3s rio\\documents\\development\\fullstackterca\\aulas-backend\\development\\moviesfullstackterca.api\\moviesfullstackterca.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|solutionrelative:moviesfullstackterca.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|c:\\users\\cursos p\u00F3s rio\\documents\\development\\fullstackterca\\aulas-backend\\development\\moviesfullstackterca.api\\moviesfullstackterca.api\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|solutionrelative:moviesfullstackterca.api\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|c:\\users\\cursos p\u00F3s rio\\documents\\development\\fullstackterca\\aulas-backend\\development\\moviesfullstackterca.api\\moviesfullstackterca.api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D403DB3-6CAC-41B3-8C71-729BC5D5F5CD}|MoviesFullstackTerca.api\\MoviesFullstackTerca.api.csproj|solutionrelative:moviesfullstackterca.api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RecaptchaService.cs",
+              "DocumentMoniker": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Services\\RecaptchaService.cs",
+              "RelativeDocumentMoniker": "MoviesFullstackTerca.api\\Services\\RecaptchaService.cs",
+              "ToolTip": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Services\\RecaptchaService.cs",
+              "RelativeToolTip": "MoviesFullstackTerca.api\\Services\\RecaptchaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T22:25:44.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MoviesFullstackTerca.api\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MoviesFullstackTerca.api\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T22:08:59.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "MoviesFullstackTerca.api\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "MoviesFullstackTerca.api\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:33:18.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "MoviesFullstackTerca.api\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "MoviesFullstackTerca.api\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T22:29:06.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "MoviesFullstackTerca.api\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Services\\UserService.cs",
+              "RelativeToolTip": "MoviesFullstackTerca.api\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T23:33:41.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "MoviesFullstackTerca.api\\Services\\MovieService.cs",
+              "ToolTip": "C:\\Users\\Cursos P\u00F3s Rio\\Documents\\development\\fullstackterca\\Aulas-backend\\development\\MoviesFullstackTerca.api\\MoviesFullstackTerca.api\\Services\\MovieService.cs",
+              "RelativeToolTip": "MoviesFullstackTerca.api\\Services\\MovieService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wGsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T23:33:36.806Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

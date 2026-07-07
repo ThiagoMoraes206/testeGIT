@@ -1,0 +1,6 @@
+@MoviesFullstackTerca.api_HostAddress = http://localhost:5211
+
+GET {{MoviesFullstackTerca.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
